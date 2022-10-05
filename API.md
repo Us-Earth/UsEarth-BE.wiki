@@ -5,18 +5,6 @@
 
 
 
-![image](https://user-images.githubusercontent.com/108817236/193951662-6fe52def-2327-43c6-a9c1-e6bb6d93929c.png)
-
-
-
-
-
-
-
-
-
-
-
 
 
 
