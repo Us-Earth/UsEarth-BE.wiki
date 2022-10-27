@@ -12,7 +12,7 @@
 4.LocalDateTime으로 받기 (날짜를 기준으로 데이터를 뽑기 때문에 비효율적인 추가 작업이 필요함)<br>
 <br>
 문제 원인 : MySQL 버전 이슈로 인해 발생하는 오류 
-![image](https://user-images.githubusercontent.com/99243066/198197002-04efbcb8-ad22-4d13-859b-0eaa7ec46a1c.png)
+[![image](https://user-images.githubusercontent.com/99243066/198197002-04efbcb8-ad22-4d13-859b-0eaa7ec46a1c.png)](https://okky.kr/articles/666641)
 https://dev.mysql.com/doc/relnotes/connector-j/8.0/en/news-8-0-20.html
 <br>
 해결 : LocalDate 대신 String 포맷을 지정하고 타입으로 저장하는 것으로 해결
