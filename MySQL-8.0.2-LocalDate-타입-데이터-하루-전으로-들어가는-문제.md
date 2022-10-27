@@ -1,7 +1,7 @@
 ### 문제 상황 : LocalDate를 기준으로 조회하는 api 테스트 중 하루 전 날짜가 출력되는 오류 발생 + 로컬데이트 타입이 하루 전으로 DB에 들어오는 문제
 ![image](https://user-images.githubusercontent.com/99243066/194022776-1587a50a-f5fe-4a95-a22b-4cde897899bf.png)
 <br>
-서버 시간의 문제인 줄 알고 LocalDate.now()를 호출하는 테스트 api 만들어 실행했으나 정상적으로 출력 DB에 들어갈 당시 하루 전으로 들어가는 것 확인
+서버 시간의 문제인 줄 알고 LocalDate.now()를 호출하는 테스트 api 만들어 실행했으나 정상적으로 출력, DB에 들어갈 당시 하루 전으로 들어가는 것 확인
 
 
 시도해 본 것 : 
