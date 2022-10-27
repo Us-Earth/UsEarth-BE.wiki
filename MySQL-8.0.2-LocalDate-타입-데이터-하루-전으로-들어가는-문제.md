@@ -14,5 +14,5 @@
 문제 원인 : MySQL 버전 이슈로 인해 발생하는 오류 
 https://okky.kr/articles/666641
 https://dev.mysql.com/doc/relnotes/connector-j/8.0/en/news-8-0-20.html
-<br>
+<br><br>
 해결 : LocalDate 대신 String 포맷을 지정하고 타입으로 저장하는 것으로 해결
